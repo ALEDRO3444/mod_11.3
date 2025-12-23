@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenador Drag and Drop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">
+        <svg class="icon-xl" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 3"/>
+        </svg>
+        Ordenador Drag & Drop
+    </h1>
+    <p class="subtitle">Reorganiza tareas en tiempo real</p>
+
+    <div class="controls">
+        <button class="btn" id="resetBtn">
+            <svg class="icon" viewBox="0 0 24 24">
+                <path d="M3 12a9 9 0 1 0 3-6.7"/>
+                <path d="M3 4v5h5"/>
+            </svg>
+            Resetear
+        </button>
+
+        <button class="btn primary" id="addBtn">
+            <svg class="icon" viewBox="0 0 24 24">
+                <path d="M12 5v14M5 12h14"/>
+            </svg>
+            Nueva tarea
+        </button>
+    </div>
+
+    <div class="columns">
+
+        <!-- TODO -->
+        <div class="column">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="18" height="18"/>
+                </svg>
+                Por hacer
+            </h2>
+            <div class="dropzone" id="todo" data-zone="todo">
+                <div class="item" draggable="true" data-id="1">
+                    <span class="drag-handle">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M5 6h14M5 12h14M5 18h14"/>
+                        </svg>
+                    </span>
+                    <span>Aprender HTML</span>
+                </div>
+                <div class="item" draggable="true" data-id="2">
+                    <span class="drag-handle">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M5 6h14M5 12h14M5 18h14"/>
+                        </svg>
+                    </span>
+                    <span>Estudiar CSS</span>
+                </div>
+                <div class="item" draggable="true" data-id="3">
+                    <span class="drag-handle">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M5 6h14M5 12h14M5 18h14"/>
+                        </svg>
+                    </span>
+                    <span>Practicar JavaScript</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="column">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M12 2v20M2 12h20"/>
+                </svg>
+                En progreso
+            </h2>
+            <div class="dropzone" id="progress" data-zone="progress">
+                <div class="item" draggable="true" data-id="4">
+                    <span class="drag-handle">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M5 6h14M5 12h14M5 18h14"/>
+                        </svg>
+                    </span>
+                    <span>Hacer proyecto</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- DONE -->
+        <div class="column">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M5 13l4 4L19 7"/>
+                </svg>
+                Completado
+            </h2>
+            <div class="dropzone" id="done" data-zone="done">
+                <div class="item" draggable="true" data-id="5">
+                    <span class="drag-handle">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M5 6h14M5 12h14M5 18h14"/>
+                        </svg>
+                    </span>
+                    <span>Completar ejercicios</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
